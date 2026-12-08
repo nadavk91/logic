@@ -2414,9 +2414,11 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
 אם \(x\in\operatorname{Dom}(f\cap g)\), קיים \(y\) כך ש-\(\langle x,y\rangle\in f\cap g\), ולכן \(\langle x,y\rangle\in f\) ו-\(\langle x,y\rangle\in g\), כלומר \(x\in\operatorname{Dom}(f)\cap\operatorname{Dom}(g)\).
 לכן בשני הכיוונים מספיק לטפל בהכלה השנייה.
 <div class="proof"><strong>הוכחה.</strong> 
-<strong>(\(\Leftarrow\))</strong> נניח ש-\(f\cup g\) פונקציה. יהי \(x\in\operatorname{Dom}(f)\cap\operatorname{Dom}(g)\); צ״ל \(x\in\operatorname{Dom}(f\cap g)\).
-הזוגות \(\langle x,f(x)\rangle\in f\) ו-\(\langle x,g(x)\rangle\in g\) שייכים שניהם ל-\(f\cup g\), ו-\(f\cup g\) פונקציה, ולכן \(f(x)=g(x)\).
-לכן \(\langle x,f(x)\rangle\in f\cap g\), כלומר \(x\in\operatorname{Dom}(f\cap g)\).
+<strong>(\(\Leftarrow\))</strong> נוכיח בקונטרפוזיציה: נניח ש-\(\operatorname{Dom}(f)\cap\operatorname{Dom}(g)\neq\operatorname{Dom}(f\cap g)\), ונראה ש-\(f\cup g\) אינה פונקציה.
+מכיוון שההכלה \(\operatorname{Dom}(f\cap g)\subseteq\operatorname{Dom}(f)\cap\operatorname{Dom}(g)\) מתקיימת תמיד,
+קיים \(x\in\operatorname{Dom}(f)\cap\operatorname{Dom}(g)\) כך ש-\(x\notin\operatorname{Dom}(f\cap g)\).
+אז \(f(x)\neq g(x)\): אחרת \(\langle x,f(x)\rangle\in f\cap g\), ואז \(x\in\operatorname{Dom}(f\cap g)\).
+אבל \(\langle x,f(x)\rangle\) ו-\(\langle x,g(x)\rangle\) שייכים שניהם ל-\(f\cup g\), ו-\(f(x)\neq g(x)\), ולכן \(f\cup g\) אינה פונקציה.
 <span class="gap"></span>
 <strong>(\(\Rightarrow\))</strong> נניח \(\operatorname{Dom}(f)\cap\operatorname{Dom}(g)=\operatorname{Dom}(f\cap g)\). יהיו \(x,y,z\) כך ש-\(\langle x,y\rangle,\langle x,z\rangle\in f\cup g\); צ״ל \(y=z\).
 אם שני הזוגות ב-\(f\), אז \(y=z\) כי \(f\) פונקציה; וכך גם אם שניהם ב-\(g\).
