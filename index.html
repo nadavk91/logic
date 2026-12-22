@@ -2899,7 +2899,7 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
 ומכיוון ש-\(t\mapsto t^3\) חח״ע על \(\mathbb{R}\), \(f_1(y)=f_2(y)\). לכן \(f_1=f_2\).</div><div class="p"><em>על:</em> תהי \(g\in\mathbb{R}^{\mathbb{R}}\). צריך למצוא \(f\) כך ש-\(\bigl(f(x+2)\bigr)^3=g(x)\) לכל \(x\). נגדיר \(f(y)=\sqrt[3]{g(y-2)}\).
 אז \(f\in\mathbb{R}^{\mathbb{R}}\), ולכל \(x\): \(\bigl(H(f)\bigr)(x)=\bigl(\sqrt[3]{g(x)}\bigr)^3=g(x)\). כלומר \(H(f)=g\).</div><div class="p notes"><strong>הערות.</strong>
 <ul><li> \(H(f)=c\circ f\circ s\), כאשר \(s(x)=x+2\) ו-\(c(y)=y^3\) (תרגול 9), ו-\(H^{-1}(g)=c^{-1}\circ g\circ s^{-1}\).
-        בתרגיל 7 נראה מה קורה כשמרכיבים עם פונקציה \(f\) שאינה בהכרח הפיכה.
+        בתרגיל 3 נראה מה קורה כשמרכיבים עם פונקציה \(f\) שאינה בהכרח הפיכה.
   </li><li> השתמשנו בכך ש-\(s\) ו-\(c\) הפיכות. למשל, אילו הגדרנו את אותו \(H\) על \(\mathbb{N}^{\mathbb{N}}\), הוא לא היה חח״ע:
         \(H(f)\) לא תלויה ב-\(f(0)\) וב-\(f(1)\).
 </li></ul></div></div></div></article>
@@ -2909,101 +2909,51 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
         למשל, עבור \(f(x)=x^2\) מעל \(\mathbb{Z}\), גם \(\langle 1,1\rangle\) וגם \(\langle 1,-1\rangle\) ב-\(f^{-1}\).
   </li><li> גם כש-\(f\) חח״ע, \(\operatorname{Dom}(f^{-1})=\operatorname{Im}(f)\), ולכן \(f^{-1}\) היא פונקציה מ-\(\operatorname{Im}(f)\) ל-\(A\), ולא בהכרח מ-\(B\).
         למשל, עבור \(f(n)=n+1\) מעל \(\mathbb{N}\), \(f^{-1}(m)=m-1\) מוגדרת רק עבור \(m\neq 0\).
-</li></ul>
-בתרגיל הבא נשלים את \(f^{-1}\) לפונקציה מכל \(B\) ל-\(A\).</div>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 3 (הופכית משמאל).</strong>
-תהי \(f:A\to B\) חח״ע, כאשר \(A\neq\emptyset\). הוכיחו שקיימת \(g:B\to A\) כך ש-\(g\circ f=\mathrm{Id}_A\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol3">הצגת הפתרון</button><div class="sol-body" id="t10-sol3" hidden><div class="p">הרעיון: \(g\) שולחת כל איבר בתמונה של \(f\) למקור (היחיד) שלו, כלומר מתנהגת כמו \(f^{-1}\), וכל איבר אחר לאיבר קבוע של \(A\).
-נקבע \(a_0\in A\) (כאן משתמשים ב-\(A\neq\emptyset\)), ונגדיר
-<div class="dm">\[k=\{\langle b,a_0\rangle\mid b\in B\setminus\operatorname{Im}(f)\},\qquad g=f^{-1}\cup k.\]</div>
-<ul><li> \(f^{-1}\) פונקציה, כי \(f\) חח״ע (לפי הדיון), ו-\(k\) פונקציה (קבועה).
-  </li><li> \(\operatorname{Dom}(f^{-1})=\operatorname{Im}(f)\) ו-\(\operatorname{Dom}(k)=B\setminus\operatorname{Im}(f)\) זרות,
-        ולכן \(\operatorname{Dom}(f^{-1})\cap\operatorname{Dom}(k)=\emptyset=\operatorname{Dom}(f^{-1}\cap k)\). לפי תרגיל 6 בתרגול 8, \(g\) פונקציה.
-  </li><li> \(\operatorname{Dom}(g)=\operatorname{Im}(f)\cup(B\setminus\operatorname{Im}(f))=B\), כי \(\operatorname{Im}(f)\subseteq B\); ו-\(\operatorname{Im}(g)\subseteq A\). לכן \(g:B\to A\).
-  </li><li> לכל \(a\in A\): \(\langle f(a),a\rangle\in f^{-1}\subseteq g\), ולכן \(g(f(a))=a\). כלומר \(g\circ f=\mathrm{Id}_A\).
-</li></ul></div><div class="p notes"><strong>הערות.</strong>
-<ul><li> על \(\operatorname{Im}(f)\), \(g\) היא בדיוק \(f^{-1}\), ומחוץ ל-\(\operatorname{Im}(f)\) אפשר להגדיר אותה איך שרוצים.
-  </li><li> למה \(A\neq\emptyset\): אם \(A=\emptyset\) ו-\(B\neq\emptyset\), אז \(f=\emptyset\) חח״ע, אבל אין בכלל פונקציה מ-\(B\) ל-\(\emptyset\).
-</li></ul></div></div></div></article>
+</li></ul></div>
 <div class="p"><strong>תזכורת: פונקציה הפיכה.</strong> \(f:A\to B\) <strong>הפיכה</strong> אם \(f^{-1}\) היא פונקציה מ-\(B\) ל-\(A\). לפי הדיון, זה קורה אם ורק אם \(f\) חח״ע ועל, ואז
 <div class="dm">\[f^{-1}\circ f=\mathrm{Id}_A,\qquad f\circ f^{-1}=\mathrm{Id}_B.\]</div>
 נסמן \(A\sim B\) אם קיימת פונקציה הפיכה \(f:A\to B\).
-בשפה של תרגיל 3: \(g:B\to A\) עם \(g\circ f=\mathrm{Id}_A\) נקראת <strong>הופכית משמאל</strong> של \(f\), ו-\(h:B\to A\) עם \(f\circ h=\mathrm{Id}_B\) נקראת <strong>הופכית מימין</strong>.
-<ul><li> יש ל-\(f\) הופכית משמאל אם ורק אם \(f\) חח״ע (כש-\(A\neq\emptyset\)): כיוון אחד הוא תרגיל 3, והשני מהתזכורת בתרגול 9 (\(g\circ f\) חח״ע \(\Rightarrow\) \(f\) חח״ע).
+פונקציה \(g:B\to A\) עם \(g\circ f=\mathrm{Id}_A\) נקראת <strong>הופכית משמאל</strong> של \(f\), ו-\(h:B\to A\) עם \(f\circ h=\mathrm{Id}_B\) נקראת <strong>הופכית מימין</strong>.
+<ul><li> יש ל-\(f\) הופכית משמאל אם ורק אם \(f\) חח״ע (כש-\(A\neq\emptyset\)): כיוון אחד מהתזכורת בתרגול 9 (\(g\circ f\) חח״ע \(\Rightarrow\) \(f\) חח״ע),
+        ובשני משלימים את \(f^{-1}\) לפונקציה מכל \(B\) (שאלה 1 בנוספות).
   </li><li> יש ל-\(f\) הופכית מימין אם ורק אם \(f\) על: אם \(f\circ h=\mathrm{Id}_B\) אז \(f\) על (התזכורת בתרגול 9); בכיוון השני בוחרים לכל \(b\in B\) מקור \(h(b)\)
         (באינסוף זו אקסיומת הבחירה).
-  </li><li> לכן \(f\) הפיכה אם ורק אם יש לה גם הופכית משמאל וגם הופכית מימין — ואז שתיהן שוות ל-\(f^{-1}\) (תרגיל 5).
+  </li><li> לכן \(f\) הפיכה אם ורק אם יש לה גם הופכית משמאל וגם הופכית מימין — ואז שתיהן שוות ל-\(f^{-1}\) (שאלה 3 בנוספות).
 </li></ul></div>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 4 (איחוד של פונקציות הפיכות).</strong>
-תהיינה \(F:A\to A'\) ו-\(G:B\to B'\) הפיכות, כאשר \(A\cap B=\emptyset\) ו-\(A'\cap B'=\emptyset\).
-<ol><li> הוכיחו ש-\(F\cup G\) היא פונקציה הפיכה מ-\(A\cup B\) ל-\(A'\cup B'\).
-  </li><li> הראו שבלי ההנחה \(A'\cap B'=\emptyset\), הפונקציה \(F\cup G\) יכולה שלא להיות חח״ע.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol4">הצגת הפתרון</button><div class="sol-body" id="t10-sol4" hidden><div class="p"><ol><li> נסמן \(H=F\cup G\).
-        <em>פונקציה:</em> \(F\cap G\subseteq(A\times A')\cap(B\times B')=\emptyset\), ולכן \(\operatorname{Dom}(F\cap G)=\emptyset=A\cap B=\operatorname{Dom}(F)\cap\operatorname{Dom}(G)\),
-        ולפי תרגיל 6 בתרגול 8, \(H\) פונקציה. התחום שלה \(A\cup B\), ולכל \(x\in A\) מתקיים \(H(x)=F(x)\), ולכל \(x\in B\), \(H(x)=G(x)\).
-<span class="gap"></span>
-        <em>חח״ע:</em> יהיו \(x_1,x_2\in A\cup B\) כך ש-\(H(x_1)=H(x_2)\). אם שניהם ב-\(A\), אז \(F(x_1)=F(x_2)\) ולכן \(x_1=x_2\); וכך גם אם שניהם ב-\(B\).
-        אם \(x_1\in A\) ו-\(x_2\in B\), אז \(H(x_1)\in A'\) ו-\(H(x_2)\in B'\), בסתירה ל-\(A'\cap B'=\emptyset\).
-<span class="gap"></span>
-        <em>על:</em> יהי \(y\in A'\cup B'\). אם \(y\in A'\), קיים \(x\in A\) כך ש-\(F(x)=y\), ואז \(H(x)=y\); וכך גם אם \(y\in B'\).
-  </li><li> \(A=\{0\}\), \(B=\{1\}\), \(A'=B'=\{0\}\), \(F(0)=0\) ו-\(G(1)=0\). אז \(F\cup G=\{\langle 0,0\rangle,\langle 1,0\rangle\}\) אינה חח״ע.
-</li></ol></div><div class="p notes"><strong>הערות.</strong>
-<ul><li> בתרגול 8 ראינו מתי איחוד של שתי פונקציות הוא פונקציה; כאן בונים מהן פונקציה הפיכה.
-  </li><li> מכאן, בהרצאה על קבוצות סופיות (בלי הוכחה): אם \(A,B\) סופיות וזרות, אז \(|A\cup B|=|A|+|B|\).
-</li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 5 (הופכית משמאל והופכית מימין).</strong>
-תהיינה \(f:A\to B\) ו-\(g,h:B\to A\) כך ש-\(g\circ f=\mathrm{Id}_A\) ו-\(f\circ h=\mathrm{Id}_B\).
-<ol><li> הוכיחו ש-\(g=h\).
-  </li><li> הסיקו ש-\(f\) הפיכה, ו-\(g=h=f^{-1}\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol5">הצגת הפתרון</button><div class="sol-body" id="t10-sol5" hidden><div class="p"><ol><li> \(g=g\circ\mathrm{Id}_B=g\circ(f\circ h)=(g\circ f)\circ h=\mathrm{Id}_A\circ h=h\).
-  </li><li> לפי התזכורת בתרגול 9: \(g\circ f=\mathrm{Id}_A\) חח״ע, ולכן \(f\) חח״ע; \(f\circ h=\mathrm{Id}_B\) על, ולכן \(f\) על. לכן \(f\) הפיכה,
-        ו-\(f^{-1}=f^{-1}\circ(f\circ h)=(f^{-1}\circ f)\circ h=h\). לפי סעיף 1 גם \(g=f^{-1}\).
-</li></ol></div><div class="p notes"><strong>הערות.</strong>
-<ul><li> לבד, הופכית משמאל לא חייבת להיות יחידה: עבור \(f:\{0,1\}\to\{0,1,2\}\), \(f(x)=x\), כל \(g:\{0,1,2\}\to\{0,1\}\) עם \(g(0)=0\) ו-\(g(1)=1\)
-        מקיימת \(g\circ f=\mathrm{Id}_{\{0,1\}}\), ויש שתיים כאלה (\(g(2)=0\) או \(g(2)=1\)).
-</li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 6 (ביטול מימין).</strong>
-תהיינה \(f:A\to B\) ו-\(g,h:B\to C\).
-<ol><li> הוכיחו או הפריכו: אם \(g\circ f=h\circ f\), אז \(g=h\).
-  </li><li> הוכיחו: אם בנוסף \(f\) על \(B\), הטענה בסעיף 1 נכונה.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol6">הצגת הפתרון</button><div class="sol-body" id="t10-sol6" hidden><div class="p"><ol><li> לא נכון: \(A=\{0\}\), \(B=C=\{0,1\}\), \(f(0)=0\), \(g=\mathrm{Id}_B\), ו-\(h(0)=h(1)=0\).
-        אז \(g\circ f=h\circ f=\{\langle 0,0\rangle\}\), אבל \(g(1)=1\neq 0=h(1)\). הבעיה: \(1\notin\operatorname{Im}(f)\), ולכן ההרכבה "לא רואה" את ההבדל ב-\(1\).
-  </li><li> יהי \(b\in B\). מכיוון ש-\(f\) על, קיים \(a\in A\) כך ש-\(f(a)=b\). אז
-        \(g(b)=g(f(a))=(g\circ f)(a)=(h\circ f)(a)=h(f(a))=h(b)\). לכן \(g=h\).
-</li></ol></div><div class="p notes"><strong>הערות.</strong>
-<ul><li> אלה סעיפים 3–4 של תרגיל 8 בתרגול 9. בסעיפים 1–2 שם ראינו ביטול משמאל: אם \(f\) חח״ע ו-\(f\circ g=f\circ h\), אז \(g=h\).
-  </li><li> דרך אחרת: אם \(r\) הופכית מימין של \(f\) (קיימת כי \(f\) על), אז \(g=g\circ f\circ r=h\circ f\circ r=h\).
-  </li><li> סעיף 2 הוא כיוון אחד של סעיף 1 בתרגיל הבא. שם נראה שגם ההפך נכון: אם אפשר לבטל את \(f\) מימין לכל \(g,h\) (ו-\(C\) עם לפחות שני איברים), אז \(f\) על.
-</li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 7 (הרכבה עם \(f\) כפונקציה).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>תרגיל 3 (הרכבה עם \(f\) כפונקציה).</strong>
 תהי \(f:A\to B\), כאשר \(A\neq\emptyset\), ותהי \(C\) קבוצה עם לפחות שני איברים. נגדיר
-<div class="dm">\[\Phi:C^B\to C^A,\qquad \Phi(g)=g\circ f.\]</div>
+<div class="dm">\[H:C^B\to C^A,\qquad H(g)=g\circ f.\]</div>
 הוכיחו:
-<ol><li> \(\Phi\) חח״ע אם ורק אם \(f\) על \(B\).
-  </li><li> \(\Phi\) על \(C^A\) אם ורק אם \(f\) חח״ע.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol7">הצגת הפתרון</button><div class="sol-body" id="t10-sol7" hidden><div class="p">נקבע \(c_1\neq c_2\) ב-\(C\).
-<ol><li> <strong>(\(\Leftarrow\))</strong> נניח ש-\(\Phi\) חח״ע, ונניח בשלילה שיש \(b_0\in B\setminus\operatorname{Im}(f)\). נגדיר \(g_1,g_2:B\to C\):
+<ol><li> \(H\) חח״ע אם ורק אם \(f\) על \(B\).
+  </li><li> \(H\) על \(C^A\) אם ורק אם \(f\) חח״ע.
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol3">הצגת הפתרון</button><div class="sol-body" id="t10-sol3" hidden><div class="p">נקבע \(c_1\neq c_2\) ב-\(C\).
+<ol><li> <strong>(\(\Leftarrow\))</strong> נניח ש-\(H\) חח״ע, ונניח בשלילה שיש \(b_0\in B\setminus\operatorname{Im}(f)\). נגדיר \(g_1,g_2:B\to C\):
         \(g_1(b)=c_1\) לכל \(b\), ו-\(g_2\) שווה ל-\(g_1\) פרט ל-\(g_2(b_0)=c_2\). אז \(g_1\neq g_2\), אבל \(g_1\circ f=g_2\circ f\),
         כי \(f\) לא מגיעה ל-\(b_0\) — סתירה.
 <span class="gap"></span>
-        <strong>(\(\Rightarrow\))</strong> נניח ש-\(f\) על. אם \(g_1\circ f=g_2\circ f\), אז \(g_1=g_2\) לפי תרגיל 6 (ביטול מימין).
-  </li><li> <strong>(\(\Leftarrow\))</strong> נניח ש-\(\Phi\) על, ונניח בשלילה ש-\(f(a_1)=f(a_2)\) עבור \(a_1\neq a_2\). ניקח \(k:A\to C\) עם \(k(a_1)=c_1\)
+        <strong>(\(\Rightarrow\))</strong> נניח ש-\(f\) על ו-\(g_1\circ f=g_2\circ f\), ויהי \(b\in B\). קיים \(a\in A\) כך ש-\(f(a)=b\), ולכן
+        \(g_1(b)=g_1(f(a))=g_2(f(a))=g_2(b)\). לכן \(g_1=g_2\).
+  </li><li> <strong>(\(\Leftarrow\))</strong> נניח ש-\(H\) על, ונניח בשלילה ש-\(f(a_1)=f(a_2)\) עבור \(a_1\neq a_2\). ניקח \(k:A\to C\) עם \(k(a_1)=c_1\)
         ו-\(k(a)=c_2\) לכל \(a\neq a_1\). קיימת \(g\) עם \(g\circ f=k\), ואז \(c_1=k(a_1)=g(f(a_1))=g(f(a_2))=k(a_2)=c_2\) — סתירה.
 <span class="gap"></span>
-        <strong>(\(\Rightarrow\))</strong> נניח ש-\(f\) חח״ע, ותהי \(k:A\to C\). לפי תרגיל 3 קיימת \(r:B\to A\) עם \(r\circ f=\mathrm{Id}_A\). ניקח \(g=k\circ r:B\to C\). אז
-        <div class="dm">\[\Phi(g)=(k\circ r)\circ f=k\circ(r\circ f)=k\circ\mathrm{Id}_A=k.\]</div>
+        <strong>(\(\Rightarrow\))</strong> נניח ש-\(f\) חח״ע, ותהי \(k:A\to C\). צריך למצוא \(g:B\to C\) כך ש-\(g\circ f=k\). נגדיר
+        <div class="dm">\[g(b)=\begin{cases} k(a), &amp; b=f(a),\\ c_1, &amp; b\notin\operatorname{Im}(f).\end{cases}\]</div>
+        \(g\) מוגדרת היטב: מכיוון ש-\(f\) חח״ע, לכל \(b\in\operatorname{Im}(f)\) יש \(a\) יחיד כך ש-\(b=f(a)\).
+        ולכל \(a\in A\): \((g\circ f)(a)=g(f(a))=k(a)\). כלומר \(H(g)=k\).
 </li></ol></div><div class="p notes"><strong>הערות.</strong>
-<ul><li> "מתחלפים" התפקידים: \(\Phi\) חח״ע כש-\(f\) על, ועל כש-\(f\) חח״ע. במילים: \(f\) על בדיוק כשאפשר לבטל אותה מימין (סעיף 1 ותרגיל 6).
-  </li><li> בסעיף 2 אפשר לבנות את \(g\) גם ישירות: \(g(b)=k(a)\) אם \(b=f(a)\) (ה-\(a\) יחיד, כי \(f\) חח״ע), ו-\(g(b)=c_1\) אם \(b\notin\operatorname{Im}(f)\).
-  </li><li> למה \(C\) עם שני איברים לפחות: אם \(C=\{c\}\), אז ב-\(C^B\) וב-\(C^A\) יש פונקציה אחת בלבד, ו-\(\Phi\) תמיד חח״ע ועל.
-  </li><li> הרכבה משמאל, \(h\mapsto f\circ h\): שאלה 2 בנוספות.
+<ul><li> "מתחלפים" התפקידים: \(H\) חח״ע כש-\(f\) על, ועל כש-\(f\) חח״ע. במילים: \(f\) על בדיוק כשאפשר לבטל אותה מימין (סעיף 1; ראו גם שאלה 4 בנוספות).
+  </li><li> דרך אחרת לסעיף 2: אם \(r\) הופכית משמאל של \(f\) (שאלה 1 בנוספות; כאן צריך \(A\neq\emptyset\)), ניקח \(g=k\circ r\),
+        ואז \(g\circ f=k\circ(r\circ f)=k\circ\mathrm{Id}_A=k\).
+  </li><li> למה \(C\) עם שני איברים לפחות: אם \(C=\{c\}\), אז ב-\(C^B\) וב-\(C^A\) יש פונקציה אחת בלבד, ו-\(H\) תמיד חח״ע ועל.
+  </li><li> הרכבה משמאל, \(h\mapsto f\circ h\): שאלה 6 בנוספות.
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 8 (פונקציה שמורכבת עם עצמה).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>תרגיל 4 (פונקציה שמורכבת עם עצמה).</strong>
 תהי \(f:A\to A\).
 <ol><li> הוכיחו: אם \(f\circ f=\mathrm{Id}_A\), אז \(f\) הפיכה ו-\(f^{-1}=f\).
   </li><li> נניח ש-\(f\circ f=f\). הוכיחו ש-\(f(y)=y\) לכל \(y\in\operatorname{Im}(f)\).
   </li><li> נניח ש-\(f\circ f=f\). הוכיחו: אם \(f\) חח״ע, או אם \(f\) על \(A\), אז \(f=\mathrm{Id}_A\).
   </li><li> מצאו \(f:\mathbb{Z}\to\mathbb{Z}\) כך ש-\(f\circ f=f\) ו-\(f\neq\mathrm{Id}_{\mathbb{Z}}\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol8">הצגת הפתרון</button><div class="sol-body" id="t10-sol8" hidden><div class="p"><ol><li> \(\mathrm{Id}_A\) חח״ע ועל. לפי התזכורת בתרגול 9, מכיוון ש-\(f\circ f\) חח״ע, \(f\) חח״ע, ומכיוון ש-\(f\circ f\) על, \(f\) על.
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol4">הצגת הפתרון</button><div class="sol-body" id="t10-sol4" hidden><div class="p"><ol><li> \(\mathrm{Id}_A\) חח״ע ועל. לפי התזכורת בתרגול 9, מכיוון ש-\(f\circ f\) חח״ע, \(f\) חח״ע, ומכיוון ש-\(f\circ f\) על, \(f\) על.
         לכן \(f\) הפיכה, ו-\(f^{-1}=f^{-1}\circ(f\circ f)=(f^{-1}\circ f)\circ f=f\). (במילים: \(f\) היא הופכית משמאל ומימין של עצמה.)
   </li><li> יהי \(y\in\operatorname{Im}(f)\), כלומר \(y=f(x)\). אז \(f(y)=f(f(x))=f(x)=y\).
   </li><li> אם \(f\) חח״ע: לכל \(x\), \(f(f(x))=f(x)\), ומחח״ע \(f(x)=x\). אם \(f\) על: \(\operatorname{Im}(f)=A\), ולפי סעיף 2, \(f(y)=y\) לכל \(y\in A\).
@@ -3028,7 +2978,7 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
 <div class="p">איזומורפיזם הוא "שינוי שמות" של האיברים, שלא משנה שום דבר במבנה של היחס.
 למשל, \(f(1)=\emptyset\), \(f(2)=\{1\}\), \(f(3)=\{2\}\), \(f(6)=\{1,2\}\) הוא איזומורפיזם מ-\(\langle\{1,2,3,6\},\Div\rangle\) ל-\(\langle\mathcal{P}(\{1,2\}),\subseteq\rangle\):
 \(a\Div b\) אם ורק אם \(f(a)\subseteq f(b)\) (בדקו!). דיאגרמות האסה של שני הסדרים נראות אותו דבר.</div>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 9 (שאלת ההכנה: גרפים על \(\{1,2\}\)).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>תרגיל 5 (שאלת ההכנה: גרפים על \(\{1,2\}\)).</strong>
 <ol><li class="lbl-item"><span class="lbl">(א)</span>  מצאו את כל הגרפים שהעולם שלהם הוא הקבוצה \(\{1,2\}\). אילו מתוך הגרפים שמצאתם הם קבוצות סדורות חלקית?
   </li><li class="lbl-item"><span class="lbl">(ב)</span>  לכל שניים מהגרפים שמצאתם בסעיף (א), קבעו האם הם איזומורפיים.
 </li></ol>
@@ -3042,19 +2992,19 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
 <div class="p"><strong>תזכורת מההרצאה.</strong> אם \(f\) איזומורפיזם מ-\(\langle A,R\rangle\) ל-\(\langle B,S\rangle\) ו-\(R\) סימטרי, אז \(S\) סימטרי:
 יהיו \(u,v\in B\) עם \(u\,S\,v\). נכתוב \(u=f(x)\), \(v=f(y)\) (\(f\) על). אז \(x\,R\,y\), ולכן \(y\,R\,x\), ולכן \(v\,S\,u\).
 באותו אופן איזומורפיזם שומר אנטי-סימטריות. (את שאר התכונות — סדר חלקי, סדר קווי, עוקב מיידי — תוכיחו בתרגיל הבית.)</div>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 10 (מינימום ומינימלי).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>תרגיל 6 (מינימום ומינימלי).</strong>
 יהי \(f\) איזומורפיזם מ-\(\langle A,R\rangle\) ל-\(\langle B,S\rangle\). הוכיחו:
 <ol><li> אם יש ב-\(\langle A,R\rangle\) מינימום (איבר \(m\) כך ש-\(m\,R\,x\) לכל \(x\in A\)), אז יש מינימום גם ב-\(\langle B,S\rangle\).
   </li><li> אם יש ב-\(\langle A,R\rangle\) איבר מינימלי (איבר \(a\) כך שאין \(x\neq a\) עם \(x\,R\,a\)), אז יש איבר מינימלי גם ב-\(\langle B,S\rangle\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol9">הצגת הפתרון</button><div class="sol-body" id="t10-sol9" hidden><div class="p"><ol><li> יהי \(m\) מינימום ב-\(\langle A,R\rangle\). צריך למצוא \(b\in B\) כך ש-\(b\,S\,y\) לכל \(y\in B\). ניקח \(b=f(m)\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol5">הצגת הפתרון</button><div class="sol-body" id="t10-sol5" hidden><div class="p"><ol><li> יהי \(m\) מינימום ב-\(\langle A,R\rangle\). צריך למצוא \(b\in B\) כך ש-\(b\,S\,y\) לכל \(y\in B\). ניקח \(b=f(m)\).
         יהי \(y\in B\). מכיוון ש-\(f\) על, \(y=f(x)\) עבור \(x\in A\). אז \(m\,R\,x\), ולכן \(f(m)\,S\,f(x)=y\).
   </li><li> יהי \(a\) מינימלי ב-\(\langle A,R\rangle\). ניקח \(b=f(a)\), ונראה שהוא מינימלי. נניח בשלילה ש-\(y\,S\,f(a)\) עבור \(y\in B\), \(y\neq f(a)\).
         מכיוון ש-\(f\) על, \(y=f(x)\) עבור \(x\in A\), ו-\(x\neq a\) (אחרת \(y=f(a)\)). אז \(f(x)\,S\,f(a)\), ולכן \(x\,R\,a\) — בסתירה למינימליות של \(a\).
 </li></ol></div><div class="p notes"><strong>הערות.</strong>
-<ul><li> בעצם הוכחנו יותר: \(f\) שולחת מינימום למינימום ואיבר מינימלי לאיבר מינימלי. בזה נשתמש בתרגיל 12.
+<ul><li> בעצם הוכחנו יותר: \(f\) שולחת מינימום למינימום ואיבר מינימלי לאיבר מינימלי. בזה נשתמש בתרגיל 8.
   </li><li> כך גם למקסימום ולמקסימלי.
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 11 (איזומורפיים או לא?).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>תרגיל 7 (איזומורפיים או לא?).</strong>
 בכל סעיף קבעו האם שני הגרפים איזומורפיים, והוכיחו. (\(2\mathbb{N}=\{2n: n\in\mathbb{N}\}\).)
 <ol><li> \(\langle\mathbb{N},\le\rangle\) ו-\(\langle\mathbb{Z},\le\rangle\).
   </li><li> \(\langle\mathbb{Z},\le\rangle\) ו-\(\langle\mathbb{Z},\ge\rangle\).
@@ -3062,7 +3012,7 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
   </li><li> \(\langle\mathbb{N},\le\rangle\) ו-\(\langle 2\mathbb{N},\le\rangle\).
   </li><li> \(\langle\{1,2,3,4\},\le\rangle\) ו-\(\langle\{1,2,3,4\},\Div\rangle\).
   </li><li> \(\langle\{1,2,3\},\le\rangle\) ו-\(\langle\{1,2,3,4\},\le\rangle\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol10">הצגת הפתרון</button><div class="sol-body" id="t10-sol10" hidden><div class="p"><ol><li> לא. \(0\) מינימום ב-\(\langle\mathbb{N},\le\rangle\), ואילו ב-\(\langle\mathbb{Z},\le\rangle\) אין מינימום (לכל \(z\), \(z-1&lt;z\)). לפי תרגיל 10, אילו היו איזומורפיים, היה מינימום גם ב-\(\langle\mathbb{Z},\le\rangle\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol6">הצגת הפתרון</button><div class="sol-body" id="t10-sol6" hidden><div class="p"><ol><li> לא. \(0\) מינימום ב-\(\langle\mathbb{N},\le\rangle\), ואילו ב-\(\langle\mathbb{Z},\le\rangle\) אין מינימום (לכל \(z\), \(z-1&lt;z\)). לפי תרגיל 6, אילו היו איזומורפיים, היה מינימום גם ב-\(\langle\mathbb{Z},\le\rangle\).
   </li><li> כן: \(f(x)=-x\) הפיכה מ-\(\mathbb{Z}\) ל-\(\mathbb{Z}\) (כי \(f\circ f=\mathrm{Id}_{\mathbb{Z}}\)), ו-\(x\le y\) אם ורק אם \(-x\ge -y\).
   </li><li> לא. ב-\(\langle\mathbb{N},\ge\rangle\) אין מינימום: מינימום היה \(m\) עם \(m\ge x\) לכל \(x\in\mathbb{N}\), אבל \(m+1&gt;m\).
   </li><li> כן: \(f(n)=2n\) הפיכה מ-\(\mathbb{N}\) ל-\(2\mathbb{N}\), ו-\(n\le m\) אם ורק אם \(2n\le 2m\).
@@ -3073,24 +3023,78 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
         ושיש רק לאחד מהם.
   </li><li> בסעיף 4 גרף איזומורפי לחלק ממש שלו. בגרפים סופיים זה בלתי אפשרי, כי לתת-קבוצה ממש של קבוצה סופית יש פחות איברים (נראה כשנלמד על קבוצות סופיות).
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>תרגיל 12 (אוטומורפיזמים).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>תרגיל 8 (אוטומורפיזמים).</strong>
 מצאו את כל האוטומורפיזמים של כל אחד מהגרפים:
 <ol><li> \(\langle\mathcal{P}(\{1,2\}),\subseteq\rangle\).
   </li><li> \(\langle\{1,2,3\},\le\rangle\).
   </li><li> \(\langle\{1,2,3\},\emptyset\rangle\).
   </li><li> \(\langle\{1,2,3\},S\rangle\), עם \(S=\{\langle 1,2\rangle,\langle 1,3\rangle\}\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol11">הצגת הפתרון</button><div class="sol-body" id="t10-sol11" hidden><div class="p"><ol><li> אוטומורפיזם \(f\) שולח מינימום למינימום ומקסימום למקסימום (ההערה בתרגיל 10; בקס״ח יש לכל היותר מינימום אחד), ולכן \(f(\emptyset)=\emptyset\) ו-\(f(\{1,2\})=\{1,2\}\),
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-sol7">הצגת הפתרון</button><div class="sol-body" id="t10-sol7" hidden><div class="p"><ol><li> אוטומורפיזם \(f\) שולח מינימום למינימום ומקסימום למקסימום (ההערה בתרגיל 6; בקס״ח יש לכל היותר מינימום אחד), ולכן \(f(\emptyset)=\emptyset\) ו-\(f(\{1,2\})=\{1,2\}\),
         ו-\(f\) מחליפה בין \(\{1\}\) ו-\(\{2\}\) או משאירה אותם. שתי האפשרויות הן אוטומורפיזמים (השנייה מתקבלת מהחלפת השמות \(1\leftrightarrow 2\)). יש \(2\).
   </li><li> \(f(1)=1\) (מינימום) ו-\(f(3)=3\) (מקסימום), ולכן \(f(2)=2\). יש רק אחד: \(\mathrm{Id}_{\{1,2,3\}}\).
   </li><li> כל פונקציה הפיכה \(f:\{1,2,3\}\to\{1,2,3\}\) היא אוטומורפיזם, כי שני הצדדים של "\(x\,\emptyset\,y\) אם ורק אם \(f(x)\,\emptyset\,f(y)\)" תמיד שקריים. יש \(3!=6\).
   </li><li> \(1\) הוא המינימלי היחיד (כי \(1\,S\,2\) ו-\(1\,S\,3\)), ולכן \(f(1)=1\), ו-\(f\) מחליפה בין \(2\) ו-\(3\) או משאירה אותם. שתי האפשרויות הן אוטומורפיזמים. יש \(2\).
 </li></ol></div></div></div></article>
 <h3 id="t10-extra"><span class="sec-num">4</span>שאלות נוספות</h3>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 1 (מתי אפשר לבטל את \(f\)?).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 1 (הופכית משמאל).</strong>
+תהי \(f:A\to B\) חח״ע, כאשר \(A\neq\emptyset\). הוכיחו שקיימת \(g:B\to A\) כך ש-\(g\circ f=\mathrm{Id}_A\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol1">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol1" hidden><div class="p">הרעיון: \(g\) שולחת כל איבר בתמונה של \(f\) למקור (היחיד) שלו, כלומר מתנהגת כמו \(f^{-1}\), וכל איבר אחר לאיבר קבוע של \(A\).
+נקבע \(a_0\in A\) (כאן משתמשים ב-\(A\neq\emptyset\)), ונגדיר
+<div class="dm">\[k=\{\langle b,a_0\rangle\mid b\in B\setminus\operatorname{Im}(f)\},\qquad g=f^{-1}\cup k.\]</div>
+<ul><li> \(f^{-1}\) פונקציה, כי \(f\) חח״ע (לפי הדיון בתרגול), ו-\(k\) פונקציה (קבועה).
+  </li><li> \(\operatorname{Dom}(f^{-1})=\operatorname{Im}(f)\) ו-\(\operatorname{Dom}(k)=B\setminus\operatorname{Im}(f)\) זרות,
+        ולכן \(\operatorname{Dom}(f^{-1})\cap\operatorname{Dom}(k)=\emptyset=\operatorname{Dom}(f^{-1}\cap k)\). לפי תרגיל 6 בתרגול 8, \(g\) פונקציה.
+  </li><li> \(\operatorname{Dom}(g)=\operatorname{Im}(f)\cup(B\setminus\operatorname{Im}(f))=B\), כי \(\operatorname{Im}(f)\subseteq B\); ו-\(\operatorname{Im}(g)\subseteq A\). לכן \(g:B\to A\).
+  </li><li> לכל \(a\in A\): \(\langle f(a),a\rangle\in f^{-1}\subseteq g\), ולכן \(g(f(a))=a\). כלומר \(g\circ f=\mathrm{Id}_A\).
+</li></ul></div><div class="p notes"><strong>הערות.</strong>
+<ul><li> על \(\operatorname{Im}(f)\), \(g\) היא בדיוק \(f^{-1}\), ומחוץ ל-\(\operatorname{Im}(f)\) אפשר להגדיר אותה איך שרוצים.
+  </li><li> למה \(A\neq\emptyset\): אם \(A=\emptyset\) ו-\(B\neq\emptyset\), אז \(f=\emptyset\) חח״ע, אבל אין בכלל פונקציה מ-\(B\) ל-\(\emptyset\).
+</li></ul></div></div></div></article>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 2 (איחוד של פונקציות הפיכות).</strong>
+תהיינה \(F:A\to A'\) ו-\(G:B\to B'\) הפיכות, כאשר \(A\cap B=\emptyset\) ו-\(A'\cap B'=\emptyset\).
+<ol><li> הוכיחו ש-\(F\cup G\) היא פונקציה הפיכה מ-\(A\cup B\) ל-\(A'\cup B'\).
+  </li><li> הראו שבלי ההנחה \(A'\cap B'=\emptyset\), הפונקציה \(F\cup G\) יכולה שלא להיות חח״ע.
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol2">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol2" hidden><div class="p"><ol><li> נסמן \(H=F\cup G\).
+        <em>פונקציה:</em> \(F\cap G\subseteq(A\times A')\cap(B\times B')=\emptyset\), ולכן \(\operatorname{Dom}(F\cap G)=\emptyset=A\cap B=\operatorname{Dom}(F)\cap\operatorname{Dom}(G)\),
+        ולפי תרגיל 6 בתרגול 8, \(H\) פונקציה. התחום שלה \(A\cup B\), ולכל \(x\in A\) מתקיים \(H(x)=F(x)\), ולכל \(x\in B\), \(H(x)=G(x)\).
+<span class="gap"></span>
+        <em>חח״ע:</em> יהיו \(x_1,x_2\in A\cup B\) כך ש-\(H(x_1)=H(x_2)\). אם שניהם ב-\(A\), אז \(F(x_1)=F(x_2)\) ולכן \(x_1=x_2\); וכך גם אם שניהם ב-\(B\).
+        אם \(x_1\in A\) ו-\(x_2\in B\), אז \(H(x_1)\in A'\) ו-\(H(x_2)\in B'\), בסתירה ל-\(A'\cap B'=\emptyset\).
+<span class="gap"></span>
+        <em>על:</em> יהי \(y\in A'\cup B'\). אם \(y\in A'\), קיים \(x\in A\) כך ש-\(F(x)=y\), ואז \(H(x)=y\); וכך גם אם \(y\in B'\).
+  </li><li> \(A=\{0\}\), \(B=\{1\}\), \(A'=B'=\{0\}\), \(F(0)=0\) ו-\(G(1)=0\). אז \(F\cup G=\{\langle 0,0\rangle,\langle 1,0\rangle\}\) אינה חח״ע.
+</li></ol></div><div class="p notes"><strong>הערות.</strong>
+<ul><li> בתרגול 8 ראינו מתי איחוד של שתי פונקציות הוא פונקציה; כאן בונים מהן פונקציה הפיכה.
+  </li><li> מכאן, בהרצאה על קבוצות סופיות (בלי הוכחה): אם \(A,B\) סופיות וזרות, אז \(|A\cup B|=|A|+|B|\).
+</li></ul></div></div></div></article>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 3 (הופכית משמאל והופכית מימין).</strong>
+תהיינה \(f:A\to B\) ו-\(g,h:B\to A\) כך ש-\(g\circ f=\mathrm{Id}_A\) ו-\(f\circ h=\mathrm{Id}_B\).
+<ol><li> הוכיחו ש-\(g=h\).
+  </li><li> הסיקו ש-\(f\) הפיכה, ו-\(g=h=f^{-1}\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol3">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol3" hidden><div class="p"><ol><li> \(g=g\circ\mathrm{Id}_B=g\circ(f\circ h)=(g\circ f)\circ h=\mathrm{Id}_A\circ h=h\).
+  </li><li> לפי התזכורת בתרגול 9: \(g\circ f=\mathrm{Id}_A\) חח״ע, ולכן \(f\) חח״ע; \(f\circ h=\mathrm{Id}_B\) על, ולכן \(f\) על. לכן \(f\) הפיכה,
+        ו-\(f^{-1}=f^{-1}\circ(f\circ h)=(f^{-1}\circ f)\circ h=h\). לפי סעיף 1 גם \(g=f^{-1}\).
+</li></ol></div><div class="p notes"><strong>הערות.</strong>
+<ul><li> לבד, הופכית משמאל לא חייבת להיות יחידה: עבור \(f:\{0,1\}\to\{0,1,2\}\), \(f(x)=x\), כל \(g:\{0,1,2\}\to\{0,1\}\) עם \(g(0)=0\) ו-\(g(1)=1\)
+        מקיימת \(g\circ f=\mathrm{Id}_{\{0,1\}}\), ויש שתיים כאלה (\(g(2)=0\) או \(g(2)=1\)).
+</li></ul></div></div></div></article>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 4 (ביטול מימין).</strong>
+תהיינה \(f:A\to B\) ו-\(g,h:B\to C\).
+<ol><li> הוכיחו או הפריכו: אם \(g\circ f=h\circ f\), אז \(g=h\).
+  </li><li> הוכיחו: אם בנוסף \(f\) על \(B\), הטענה בסעיף 1 נכונה.
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol4">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol4" hidden><div class="p"><ol><li> לא נכון: \(A=\{0\}\), \(B=C=\{0,1\}\), \(f(0)=0\), \(g=\mathrm{Id}_B\), ו-\(h(0)=h(1)=0\).
+        אז \(g\circ f=h\circ f=\{\langle 0,0\rangle\}\), אבל \(g(1)=1\neq 0=h(1)\). הבעיה: \(1\notin\operatorname{Im}(f)\), ולכן ההרכבה "לא רואה" את ההבדל ב-\(1\).
+  </li><li> יהי \(b\in B\). מכיוון ש-\(f\) על, קיים \(a\in A\) כך ש-\(f(a)=b\). אז
+        \(g(b)=g(f(a))=(g\circ f)(a)=(h\circ f)(a)=h(f(a))=h(b)\). לכן \(g=h\).
+</li></ol></div><div class="p notes"><strong>הערות.</strong>
+<ul><li> אלה סעיפים 3–4 של תרגיל 8 בתרגול 9. בסעיפים 1–2 שם ראינו ביטול משמאל: אם \(f\) חח״ע ו-\(f\circ g=f\circ h\), אז \(g=h\).
+  </li><li> דרך אחרת: אם \(r\) הופכית מימין של \(f\) (קיימת כי \(f\) על; ראו התזכורת בתרגול), אז \(g=g\circ f\circ r=h\circ f\circ r=h\).
+  </li><li> סעיף 2 הוא כיוון אחד של סעיף 1 בתרגיל 3 בתרגול. שם ראינו שגם ההפך נכון: אם אפשר לבטל את \(f\) מימין לכל \(g,h\) (ו-\(C\) עם לפחות שני איברים), אז \(f\) על.
+</li></ul></div></div></div></article>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 5 (מתי אפשר לבטל את \(f\)?).</strong>
 תהי \(f:A\to B\).
 <ol><li> הוכיחו: אם \(f\) על \(B\), אז לכל \(g:B\to C\), אם \(g\circ f\) חח״ע אז \(g\) חח״ע.
   </li><li> נניח ש-\(f\) חח״ע ו-\(A\neq\emptyset\), ושלכל \(g:B\to B\), אם \(g\circ f\) חח״ע אז \(g\) חח״ע. הוכיחו ש-\(f\) על \(B\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol1">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol1" hidden><div class="p"><ol><li> יהיו \(b_1,b_2\in B\) כך ש-\(g(b_1)=g(b_2)\). מכיוון ש-\(f\) על, קיימים \(a_1,a_2\) עם \(f(a_1)=b_1\) ו-\(f(a_2)=b_2\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol5">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol5" hidden><div class="p"><ol><li> יהיו \(b_1,b_2\in B\) כך ש-\(g(b_1)=g(b_2)\). מכיוון ש-\(f\) על, קיימים \(a_1,a_2\) עם \(f(a_1)=b_1\) ו-\(f(a_2)=b_2\).
         אז \((g\circ f)(a_1)=(g\circ f)(a_2)\), ומחח״ע של \(g\circ f\), \(a_1=a_2\). לכן \(b_1=b_2\).
   </li><li> נניח בשלילה שיש \(b_0\in B\setminus\operatorname{Im}(f)\), ויהי \(a_0\in A\). נגדיר \(g:B\to B\): \(g(b_0)=f(a_0)\), ו-\(g(b)=b\) לכל \(b\neq b_0\).
         מכיוון ש-\(f(a)\neq b_0\) לכל \(a\in A\), \((g\circ f)(a)=f(a)\), כלומר \(g\circ f=f\), והיא חח״ע. אבל \(g(b_0)=f(a_0)=g(f(a_0))\),
@@ -3099,18 +3103,18 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
 <ul><li> סעיף 1 הוא סעיף 3 של תרגיל 7 בתרגול 9. סעיף 2 הוא הכיוון ההפוך (מבחן 2019א).
   </li><li> הרעיון בסעיף 2: אם \(b_0\) מחוץ לתמונה, \(g\) יכולה "לקלקל" את \(b_0\) בלי שההרכבה תרגיש. השתמשנו בכך ש-\(f\) חח״ע (כדי ש-\(g\circ f=f\) תהיה חח״ע) ובכך ש-\(A\neq\emptyset\) (כדי שיהיה לאן לשלוח את \(b_0\)).
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 2 (הרכבה עם \(f\) משמאל, כפונקציה).</strong>
-תהי \(f:A\to B\), ותהי \(C\) קבוצה לא ריקה. נגדיר \(\Psi:A^C\to B^C\), \(\Psi(h)=f\circ h\). הוכיחו ש-\(\Psi\) חח״ע אם ורק אם \(f\) חח״ע.</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol2">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol2" hidden><div class="p"><strong>(\(\Leftarrow\))</strong> נניח ש-\(\Psi\) חח״ע, ויהיו \(a_1,a_2\in A\) עם \(f(a_1)=f(a_2)\). ניקח את הפונקציות הקבועות \(h_1,h_2:C\to A\),
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 6 (הרכבה עם \(f\) משמאל, כפונקציה).</strong>
+תהי \(f:A\to B\), ותהי \(C\) קבוצה לא ריקה. נגדיר \(\Psi:A^C\to B^C\), \(\Psi(h)=f\circ h\). הוכיחו ש-\(\Psi\) חח״ע אם ורק אם \(f\) חח״ע.</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol6">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol6" hidden><div class="p"><strong>(\(\Leftarrow\))</strong> נניח ש-\(\Psi\) חח״ע, ויהיו \(a_1,a_2\in A\) עם \(f(a_1)=f(a_2)\). ניקח את הפונקציות הקבועות \(h_1,h_2:C\to A\),
 \(h_1(c)=a_1\) ו-\(h_2(c)=a_2\). אז \(f\circ h_1=f\circ h_2\) (שתיהן קבועות \(f(a_1)\)), ולכן \(h_1=h_2\). מכיוון ש-\(C\neq\emptyset\), נקבל \(a_1=a_2\).</div><div class="p"><strong>(\(\Rightarrow\))</strong> נניח ש-\(f\) חח״ע. אם \(f\circ h_1=f\circ h_2\), אז \(h_1=h_2\) לפי תרגיל 8 בתרגול 9 (סעיף 2).</div><div class="p notes"><strong>הערות.</strong>
-<ul><li> השוו לתרגיל 7 בתרגול: מימין (\(g\mapsto g\circ f\)) התפקידים "מתחלפים", ומשמאל לא. במילים: \(f\) חח״ע בדיוק כשאפשר לבטל אותה משמאל.
+<ul><li> השוו לתרגיל 3 בתרגול: מימין (\(g\mapsto g\circ f\)) התפקידים "מתחלפים", ומשמאל לא. במילים: \(f\) חח״ע בדיוק כשאפשר לבטל אותה משמאל.
   </li><li> גם \(\Psi\) על אם ורק אם \(f\) על. אבל בכיוון (\(\Rightarrow\)) צריך לבחור לכל \(c\in C\) מקור של \(k(c)\), ובאינסוף זו אקסיומת הבחירה.
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 3 (כל פונקציה עוברת דרך קבוצת מנה).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 7 (כל פונקציה עוברת דרך קבוצת מנה).</strong>
 תהי \(f:A\to B\), ויהי \(E\) היחס מעל \(A\): \(a\,E\,a'\) אם \(f(a)=f(a')\). ראינו ש-\(E\) יחס שקילות (שאלה 10 בנוספות לתרגול 8).
 נגדיר \(g:A/E\to\operatorname{Im}(f)\) על ידי \(g([a]_E)=f(a)\).
 <ol><li> הוכיחו ש-\(g\) מוגדרת היטב.
   </li><li> הוכיחו ש-\(g\) חח״ע ועל.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol3">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol3" hidden><div class="p"><ol><li> צ״ל: אם \([a]_E=[a']_E\), אז \(f(a)=f(a')\). אכן, \([a]_E=[a']_E\) גורר \(a\,E\,a'\), כלומר \(f(a)=f(a')\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol7">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol7" hidden><div class="p"><ol><li> צ״ל: אם \([a]_E=[a']_E\), אז \(f(a)=f(a')\). אכן, \([a]_E=[a']_E\) גורר \(a\,E\,a'\), כלומר \(f(a)=f(a')\).
   </li><li> <em>חח״ע:</em> אם \(g([a]_E)=g([a']_E)\), אז \(f(a)=f(a')\), כלומר \(a\,E\,a'\), ולכן \([a]_E=[a']_E\).
         <em>על:</em> יהי \(y\in\operatorname{Im}(f)\); אז \(y=f(a)\) עבור \(a\in A\), ו-\(g([a]_E)=y\).
 </li></ol></div><div class="p notes"><strong>הערות.</strong>
@@ -3118,29 +3122,29 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
   </li><li> מכאן \(f=\iota\circ g\circ\pi\), כאשר \(\pi(a)=[a]_E\) (על), \(g\) חח״ע ועל, ו-\(\iota:\operatorname{Im}(f)\to B\), \(\iota(y)=y\) (חח״ע):
         כל פונקציה היא הרכבה של פונקציה על, פונקציה חח״ע ועל, ופונקציה חח״ע.
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 4 (קבוצת חזקה ופונקציות אופייניות).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 8 (קבוצת חזקה ופונקציות אופייניות).</strong>
 תהי \(A\) קבוצה. לכל \(X\subseteq A\) נגדיר \(\chi_X:A\to\{0,1\}\): \(\chi_X(a)=1\) אם \(a\in X\), ו-\(\chi_X(a)=0\) אם \(a\notin X\).
-הוכיחו שהפונקציה \(X\mapsto\chi_X\) היא פונקציה הפיכה מ-\(\mathcal{P}(A)\) ל-\(\{0,1\}^A\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol4">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol4" hidden><div class="p"><em>חח״ע:</em> אם \(X\neq Y\), נניח שקיים \(a\in X\setminus Y\) (המקרה השני סימטרי). אז \(\chi_X(a)=1\neq 0=\chi_Y(a)\), ולכן \(\chi_X\neq\chi_Y\).
+הוכיחו שהפונקציה \(X\mapsto\chi_X\) היא פונקציה הפיכה מ-\(\mathcal{P}(A)\) ל-\(\{0,1\}^A\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol8">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol8" hidden><div class="p"><em>חח״ע:</em> אם \(X\neq Y\), נניח שקיים \(a\in X\setminus Y\) (המקרה השני סימטרי). אז \(\chi_X(a)=1\neq 0=\chi_Y(a)\), ולכן \(\chi_X\neq\chi_Y\).
 <em>על:</em> תהי \(g:A\to\{0,1\}\), ונסמן \(X=g^{-1}[\{1\}]\). אז \(\chi_X(a)=1\iff a\in X\iff g(a)=1\), ולכן \(\chi_X=g\).</div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 5 (נקודת שבת של פונקציה מונוטונית).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 9 (נקודת שבת של פונקציה מונוטונית).</strong>
 תהי \(A\) קבוצה, ותהי \(F:\mathcal{P}(A)\to\mathcal{P}(A)\) <strong>מונוטונית</strong>: לכל \(X\subseteq Y\subseteq A\) מתקיים \(F(X)\subseteq F(Y)\).
-הוכיחו שקיימת \(C\subseteq A\) כך ש-\(F(C)=C\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol5">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol5" hidden><div class="p">נסמן \(\mathcal{B}=\{X\subseteq A: X\subseteq F(X)\}\) ו-\(C=\bigcup\mathcal{B}\).
+הוכיחו שקיימת \(C\subseteq A\) כך ש-\(F(C)=C\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol9">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol9" hidden><div class="p">נסמן \(\mathcal{B}=\{X\subseteq A: X\subseteq F(X)\}\) ו-\(C=\bigcup\mathcal{B}\).
 <ul><li> \(C\subseteq F(C)\): לכל \(X\in\mathcal{B}\), \(X\subseteq C\), ולכן \(X\subseteq F(X)\subseteq F(C)\). לכן גם האיחוד \(C\subseteq F(C)\).
   </li><li> \(F(C)\subseteq C\): מהסעיף הקודם ומהמונוטוניות, \(F(C)\subseteq F(F(C))\), כלומר \(F(C)\in\mathcal{B}\), ולכן \(F(C)\subseteq\bigcup\mathcal{B}=C\).
 </li></ul></div><div class="p notes"><strong>הערות.</strong>
 <ul><li> מבחן 2005א, שאלה 1 (מתוך עזרתון 9 של עדי פז). \(C\) היא נקודת השבת הגדולה ביותר: כל \(Y\) עם \(F(Y)=Y\) שייכת ל-\(\mathcal{B}\).
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 6 (הורדת איבר).</strong>
-תהי \(F:A\to B\) הפיכה, ויהי \(a\in A\). הוכיחו שהצמצום \(G=F\cap\bigl((A\setminus\{a\})\times B\bigr)\) הוא פונקציה הפיכה מ-\(A\setminus\{a\}\) ל-\(B\setminus\{F(a)\}\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol6">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol6" hidden><div class="p">\(G\) מוכלת בפונקציה \(F\), ולכן היא פונקציה, עם תחום \(A\setminus\{a\}\) ו-\(G(x)=F(x)\).
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 10 (הורדת איבר).</strong>
+תהי \(F:A\to B\) הפיכה, ויהי \(a\in A\). הוכיחו שהצמצום \(G=F\cap\bigl((A\setminus\{a\})\times B\bigr)\) הוא פונקציה הפיכה מ-\(A\setminus\{a\}\) ל-\(B\setminus\{F(a)\}\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol10">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol10" hidden><div class="p">\(G\) מוכלת בפונקציה \(F\), ולכן היא פונקציה, עם תחום \(A\setminus\{a\}\) ו-\(G(x)=F(x)\).
 לכל \(x\neq a\), מחח״ע של \(F\), \(F(x)\neq F(a)\); לכן \(G:A\setminus\{a\}\to B\setminus\{F(a)\}\).
 \(G\) חח״ע כי \(F\) חח״ע. \(G\) על: יהי \(y\in B\setminus\{F(a)\}\). קיים \(x\in A\) כך ש-\(F(x)=y\), ו-\(x\neq a\) כי \(y\neq F(a)\). לכן \(G(x)=y\).</div><div class="p notes"><strong>הערות.</strong>
 <ul><li> מכאן בהרצאה: אם \(|A|=n+1\) ו-\(a\in A\), אז \(|A\setminus\{a\}|=n\).
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 7 (שובך היונים).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 11 (שובך היונים).</strong>
 <ol><li> יהי \(n\ge 1\). הוכיחו שבכל קבוצה של \(n+1\) מספרים שלמים יש שניים שההפרש ביניהם מתחלק ב-\(n\).
   </li><li> תהי \(X\subseteq\{1,\dots,2n\}\) עם \(|X|=n+1\). הוכיחו שיש ב-\(X\) שני מספרים שסכומם \(2n+1\), ושיש ב-\(X\) שני מספרים עוקבים.
   </li><li> הראו שבסעיף 2 לא מספיק \(|X|=n\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol7">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol7" hidden><div class="p"><ol><li> תהי \(X\) הקבוצה, ונגדיר \(f:X\to\{0,\dots,n-1\}\), \(f(x)=\) השארית של \(x\) בחלוקה ב-\(n\). מכיוון ש-\(|X|=n+1&gt;n\), לפי שובך היונים
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol11">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol11" hidden><div class="p"><ol><li> תהי \(X\) הקבוצה, ונגדיר \(f:X\to\{0,\dots,n-1\}\), \(f(x)=\) השארית של \(x\) בחלוקה ב-\(n\). מכיוון ש-\(|X|=n+1&gt;n\), לפי שובך היונים
         קיימים \(x\neq y\) ב-\(X\) עם \(f(x)=f(y)\), ואז \(n\Div(x-y)\).
   </li><li> נחלק את \(\{1,\dots,2n\}\) ל-\(n\) זוגות \(\{k,2n+1-k\}\), \(1\le k\le n\), ונגדיר \(f:X\to\{1,\dots,n\}\), \(f(x)=\min\{x,2n+1-x\}\) (מספר הזוג של \(x\)).
         מכיוון ש-\(|X|&gt;n\), קיימים \(x\neq y\) עם \(f(x)=f(y)=k\), כלומר \(\{x,y\}=\{k,2n+1-k\}\) ו-\(x+y=2n+1\).
@@ -3149,21 +3153,21 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
 </li></ol></div><div class="p notes"><strong>הערות.</strong>
 <ul><li> בכל שימוש בשובך היונים צריך להגיד מי ה"יונים" (התחום), מי ה"שובכים" (הטווח), ומה הפונקציה.
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 8 (חברים).</strong>
-בקבוצה \(A\) של \(n\ge 2\) אנשים, יחס החברות \(R\) סימטרי, ואף אחד אינו חבר של עצמו. הוכיחו שיש ב-\(A\) שני אנשים עם אותו מספר חברים (בתוך \(A\)).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol8">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol8" hidden><div class="p">לכל \(x\in A\) נסמן \(d(x)=|\{y\in A: x\,R\,y\}|\). מכיוון ש-\(x\) אינו חבר של עצמו, \(d(x)\in\{0,1,\dots,n-1\}\) — \(n\) ערכים, ו-\(n\) אנשים, כך שעוד אי אפשר להפעיל את שובך היונים.
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 12 (חברים).</strong>
+בקבוצה \(A\) של \(n\ge 2\) אנשים, יחס החברות \(R\) סימטרי, ואף אחד אינו חבר של עצמו. הוכיחו שיש ב-\(A\) שני אנשים עם אותו מספר חברים (בתוך \(A\)).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol12">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol12" hidden><div class="p">לכל \(x\in A\) נסמן \(d(x)=|\{y\in A: x\,R\,y\}|\). מכיוון ש-\(x\) אינו חבר של עצמו, \(d(x)\in\{0,1,\dots,n-1\}\) — \(n\) ערכים, ו-\(n\) אנשים, כך שעוד אי אפשר להפעיל את שובך היונים.
 אבל \(0\) ו-\(n-1\) לא מופיעים שניהם: אם \(d(x)=n-1\), אז \(x\) חבר של כל האחרים, ומהסימטריה לכל \(y\neq x\) יש לפחות חבר אחד, כלומר \(d(y)\ge1\).
 לכן \(d\) היא פונקציה מ-\(A\) ל-\(\{0,\dots,n-2\}\) או ל-\(\{1,\dots,n-1\}\), קבוצה בת \(n-1\) איברים, ולפי שובך היונים יש \(x\neq y\) עם \(d(x)=d(y)\).</div><div class="p notes"><strong>הערות.</strong>
 <ul><li> זו דוגמה שבה הפונקציה "הטבעית" לא מספיקה מיד, וצריך קודם לצמצם את הטווח.
 </li></ul></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 9 (שובך היונים: מספר שמחלק מספר אחר).</strong>
-תהי \(X\subseteq[2n]\) עם \(|X|=n+1\). הוכיחו שיש \(x\neq y\) ב-\(X\) כך ש-\(x\Div y\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol9">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol9" hidden><div class="p">כל \(x\in[2n]\) נכתב באופן יחיד כ-\(x=2^i q\) עם \(q\) אי-זוגי, ו-\(q\in\{1,3,\dots,2n-1\}\) — יש \(n\) אפשרויות.
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 13 (שובך היונים: מספר שמחלק מספר אחר).</strong>
+תהי \(X\subseteq[2n]\) עם \(|X|=n+1\). הוכיחו שיש \(x\neq y\) ב-\(X\) כך ש-\(x\Div y\).</div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol13">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol13" hidden><div class="p">כל \(x\in[2n]\) נכתב באופן יחיד כ-\(x=2^i q\) עם \(q\) אי-זוגי, ו-\(q\in\{1,3,\dots,2n-1\}\) — יש \(n\) אפשרויות.
 נגדיר \(f(x)=q\). לפי שובך היונים יש \(x\neq y\) ב-\(X\) עם \(f(x)=f(y)=q\), כלומר \(x=2^iq\) ו-\(y=2^jq\) עם \(i\neq j\).
 אם \(i&lt;j\) אז \(x\Div y\), ואחרת \(y\Div x\).</div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 10 (חבר משותף יחיד).</strong>
-כמו בשאלה 8, יחס החברות סימטרי ואף אחד אינו חבר של עצמו.
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 14 (חבר משותף יחיד).</strong>
+כמו בשאלה 12, יחס החברות סימטרי ואף אחד אינו חבר של עצמו.
 <ol><li> הוכיחו שאין קבוצה של \(4\) אנשים שבה לכל שניים יש בדיוק חבר משותף אחד.
   </li><li> מצאו קבוצה כזו של \(7\) אנשים.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol10">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol10" hidden><div class="p"><ol><li> נניח שיש. יהי \(x\) אדם ויהי \(y\) חבר של \(x\). ל-\(x\) ול-\(y\) יש חבר משותף יחיד \(z\), והוא חבר של \(x\). לכן החברים של \(x\) מתחלקים לזוגות \(\{y,z\}\)
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol14">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol14" hidden><div class="p"><ol><li> נניח שיש. יהי \(x\) אדם ויהי \(y\) חבר של \(x\). ל-\(x\) ול-\(y\) יש חבר משותף יחיד \(z\), והוא חבר של \(x\). לכן החברים של \(x\) מתחלקים לזוגות \(\{y,z\}\)
         (כל חבר של \(x\) חבר בדיוק של חבר אחד אחר של \(x\)), ומספר החברים של \(x\) זוגי. מכיוון שהוא לכל היותר \(3\), הוא \(0\) או \(2\);
         והוא לא \(0\), כי ל-\(x\) ולאדם אחר יש חבר משותף. לכן לכל אחד בדיוק \(2\) חברים.
         עכשיו נספור זוגות \(\{u,v\}\) עם חבר משותף: כל זוג מתוך \(\binom{4}{2}=6\) הזוגות נספר פעם אחת, ומצד שני כל אדם \(w\) הוא החבר המשותף של
@@ -3171,25 +3175,25 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
   </li><li> \(g\) חבר של כולם, ובנוסף \(1,2\) חברים, \(3,4\) חברים ו-\(5,6\) חברים (שלושה משולשים עם קודקוד משותף \(g\)).
         לשני אנשים מתוך \(1,\dots,6\) החבר המשותף היחיד הוא \(g\); ל-\(g\) ול-\(1\) החבר המשותף היחיד הוא \(2\), וכן הלאה.
 </li></ol></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 11 (שאלת הכנה 2 לתרגול 10: \(\cong\) כיחס שקילות).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 15 (שאלת הכנה 2 לתרגול 10: \(\cong\) כיחס שקילות).</strong>
 בהינתן קבוצה \(\mathcal{M}\) שכל איבריה הם גרפים, נסמן
 <div class="dm">\[\cong_{\mathcal{M}}=\bigl\{\bigl\langle\langle A,R\rangle,\langle B,S\rangle\bigr\rangle \;\big|\; \langle A,R\rangle,\langle B,S\rangle\in\mathcal{M}\wedge\langle A,R\rangle\cong\langle B,S\rangle\bigr\}.\]</div>
 הוכיחו או הפריכו: לכל קבוצה \(\mathcal{M}\) של גרפים, \(\cong_{\mathcal{M}}\) הוא יחס שקילות מעל \(\mathcal{M}\).</div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 12 (פונקציה שומרת סדר).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 16 (פונקציה שומרת סדר).</strong>
 יהיו \(R,S\) יחסי סדר חלקי מעל קבוצות לא ריקות \(A,B\). פונקציה \(f:A\to B\) <strong>שומרת סדר</strong> אם לכל \(a_1,a_2\in A\): אם \(a_1\,R\,a_2\) אז \(f(a_1)\,S\,f(a_2)\)
 (רק כיוון אחד, בניגוד לאיזומורפיזם).
 <ol><li> הוכיחו: אם \(f\) שומרת סדר ועל, ויש ב-\(A\) מינימום, אז יש ב-\(B\) מינימום.
   </li><li> הוכיחו: אם \(f\) שומרת סדר וחח״ע, ויש \(b\in\operatorname{Im}(f)\) מקסימלי ב-\(B\), אז יש ב-\(A\) איבר מקסימלי.
   </li><li> הראו שפונקציה שומרת סדר, חח״ע ועל, לא חייבת לשלוח איבר מינימלי לאיבר מינימלי.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol11">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol11" hidden><div class="p"><ol><li> יהי \(m\) המינימום של \(A\), ויהי \(y\in B\). \(y=f(x)\), ו-\(m\,R\,x\), ולכן \(f(m)\,S\,y\). לכן \(f(m)\) מינימום.
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol15">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol15" hidden><div class="p"><ol><li> יהי \(m\) המינימום של \(A\), ויהי \(y\in B\). \(y=f(x)\), ו-\(m\,R\,x\), ולכן \(f(m)\,S\,y\). לכן \(f(m)\) מינימום.
   </li><li> \(b=f(a)\). נניח \(a\,R\,x\) עם \(x\neq a\); אז \(f(a)\,S\,f(x)\) ו-\(f(x)\neq f(a)\) (חח״ע), בסתירה למקסימליות של \(b\). לכן \(a\) מקסימלי.
   </li><li> \(A=B=\{1,2\}\), \(R=\mathrm{Id}_A\), \(S\) הסדר \(\le\), \(f=\mathrm{Id}\). \(f\) שומרת סדר (כי \(R=\mathrm{Id}_A\)), ו-\(2\) מינימלי לפי \(R\) אבל לא לפי \(\le\).
 </li></ol></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 13 (גודל היחס).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 17 (גודל היחס).</strong>
 יהי \(f\) איזומורפיזם מ-\(\langle A,R\rangle\) ל-\(\langle B,S\rangle\).
 <ol><li> הוכיחו ש-\(R\sim S\).
   </li><li> הראו שההפך לא נכון: מצאו שני גרפים \(\langle A,R\rangle\), \(\langle B,S\rangle\) עם \(A\sim B\) ו-\(R\sim S\) שאינם איזומורפיים.
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol12">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol12" hidden><div class="p"><ol><li> נגדיר \(g:R\to S\), \(g(\langle x,y\rangle)=\langle f(x),f(y)\rangle\); הערך ב-\(S\) כי \(x\,R\,y\) גורר \(f(x)\,S\,f(y)\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol16">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol16" hidden><div class="p"><ol><li> נגדיר \(g:R\to S\), \(g(\langle x,y\rangle)=\langle f(x),f(y)\rangle\); הערך ב-\(S\) כי \(x\,R\,y\) גורר \(f(x)\,S\,f(y)\).
         \(g\) חח״ע: אם \(\langle f(x),f(y)\rangle=\langle f(x'),f(y')\rangle\), אז \(f(x)=f(x')\) ו-\(f(y)=f(y')\), ומחח״ע של \(f\), \(\langle x,y\rangle=\langle x',y'\rangle\).
         \(g\) על: יהי \(\langle u,v\rangle\in S\). נכתוב \(u=f(x)\), \(v=f(y)\); אז \(f(x)\,S\,f(y)\), ולכן \(x\,R\,y\) ו-\(g(\langle x,y\rangle)=\langle u,v\rangle\).
         לכן \(g\) הפיכה ו-\(R\sim S\).
@@ -3198,13 +3202,13 @@ mjx-container { direction: ltr; unicode-bidi: isolate; }
         נניח בשלילה ש-\(f\) איזומורפיזם מ-\(\langle A,R\rangle\) ל-\(\langle B,S\rangle\), ונכתוב \(1=f(x)\), \(2=f(y)\), \(3=f(z)\).
         מ-\(1\,S\,2\) ו-\(1\,S\,3\) נקבל \(x\,R\,y\) ו-\(x\,R\,z\), ו-\(y\neq z\) (כי \(f(y)\neq f(z)\)). אבל ב-\(R\) כל איבר קשור לכל היותר לאיבר אחד — סתירה.
 </li></ol></div></div></div></article>
-<article class="exercise"><div class="p ex-statement"><strong>שאלה 14 (אותו גודל, אבל לא איזומורפיים).</strong>
+<article class="exercise"><div class="p ex-statement"><strong>שאלה 18 (אותו גודל, אבל לא איזומורפיים).</strong>
 יהי \(A=\{0,1,2,3,4,5\}\). נגדיר יחסים סימטריים מעל \(A\):
 \(R\) — "מעגל": \(x\,R\,y\) אם \(y-x\equiv\pm1\pmod 6\);
 \(S\) — "שני משולשים": \(x\,S\,y\) אם \(x\neq y\) ושניהם ב-\(\{0,1,2\}\) או שניהם ב-\(\{3,4,5\}\).
 <ol><li> הראו שכל איבר קשור בדיוק לשני איברים בשני הגרפים, ובפרט \(|R|=|S|\).
   </li><li> הוכיחו ש-\(\langle A,R\rangle\not\cong\langle A,S\rangle\).
-</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol13">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol13" hidden><div class="p"><ol><li> ב-\(R\), \(x\) קשור ל-\(x\pm1\) (מודולו \(6\)); ב-\(S\), \(x\) קשור לשני האיברים האחרים בשלשה שלו. לכן \(|R|=|S|=12\).
+</li></ol></div><div class="solution"><button type="button" class="sol-toggle" aria-expanded="false" aria-controls="t10-x-sol17">הצגת הפתרון</button><div class="sol-body" id="t10-x-sol17" hidden><div class="p"><ol><li> ב-\(R\), \(x\) קשור ל-\(x\pm1\) (מודולו \(6\)); ב-\(S\), \(x\) קשור לשני האיברים האחרים בשלשה שלו. לכן \(|R|=|S|=12\).
   </li><li> ב-\(S\) יש "משולש": שלושה איברים שונים שכל שניים מהם קשורים (\(0,1,2\)). ב-\(R\) אין: אם \(x\,R\,y\) ו-\(x\,R\,z\) עם \(y\neq z\), אז \(\{y,z\}=\{x-1,x+1\}\),
         ו-\((x+1)-(x-1)=2\not\equiv\pm1\). איזומורפיזם שומר "משולש" (אם \(f\) איזומורפיזם מ-\(R\) ל-\(S\), אז \(f^{-1}\) מעביר משולש ב-\(S\) למשולש ב-\(R\)),
         ולכן הגרפים אינם איזומורפיים.
